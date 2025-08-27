@@ -3,7 +3,8 @@
 <div align="center">
   <img src="img/logo.png" alt="Scenicity" height="100" />
   <h1 align="center">EcoFuturo</h1>
-  <p align="center">Gateway to a Sustainable Future</p>
+  <p align="center">Portal para um Futuro Sustentável</p>
+
 </div>
 
 <div align="center">
